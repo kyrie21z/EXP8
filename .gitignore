@@ -1,0 +1,15 @@
+# Ignore everything by default; keep this repository code-only.
+*
+
+# Git metadata files.
+!.gitignore
+
+# Source code and runnable submission package.
+!scripts/
+!scripts/**/*.py
+!submission_src/
+!submission_src/*.py
+!submission_src/*.md
+!submission_src/*.txt
+!submission_src/*.yaml
+!submission_src/*.yml
